@@ -6453,6 +6453,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--4f809a1c-978e-47c7-a6da-f721ca86ecaf",
+            "created": "2026-11-30T12:50:52.461Z",
+            "modified": "2026-11-30T12:50:52.461Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://sblpqgt.com/nwowsyZwQCp/qmLyJDUIPYIzaB6PVnRT3a6b85']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-30T12:50:52.461Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--89d8ca0d-b50c-4bd3-bc01-1bc76b072f61",
             "created": "2025-08-25T07:10:09.377Z",
             "modified": "2025-08-25T07:10:09.377Z",
