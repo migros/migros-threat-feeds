@@ -3685,6 +3685,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--0f0fe536-2a36-4028-bdac-ae3bf88f39a3",
+            "created": "2026-11-30T11:13:41.552Z",
+            "modified": "2026-11-30T11:13:41.552Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://tootstoys.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-30T11:13:41.552Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--15390bf4-3f0d-44ad-bddf-8f10f62cb4ec",
             "created": "2025-07-10T14:30:10.623Z",
             "modified": "2025-07-10T14:30:10.623Z",
@@ -3745,6 +3761,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-10-27T12:38:38.623Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--6045ff8a-5302-49d4-b552-688337e2a265",
+            "created": "2026-11-30T11:16:43.754Z",
+            "modified": "2026-11-30T11:16:43.754Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://ctrk.klclick3.com/l/01M6VV811J63W0XG8N894GZWWP_37']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-30T11:16:43.754Z"
         },
         {
             "type": "indicator",
@@ -4997,6 +5029,38 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--9bda31cc-5140-4df9-889f-478b47ba525c",
+            "created": "2026-11-30T11:09:40.079Z",
+            "modified": "2026-11-30T11:09:40.079Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://serologystein.boats']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-30T11:09:40.079Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--f9165806-8874-4a34-ae14-d795d657ee94",
+            "created": "2026-11-30T11:09:39.759Z",
+            "modified": "2026-11-30T11:09:39.759Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://flowcode.com/p/UhcLcLD5']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-30T11:09:39.759Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--4b01779d-2e7a-42da-bd2d-9b301c4d0cc1",
             "created": "2025-10-10T14:21:07.770Z",
             "modified": "2025-10-10T14:21:07.770Z",
@@ -5621,6 +5685,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--8f8f3661-4b60-4b74-83a0-3ee5d9a56d57",
+            "created": "2026-11-30T11:16:43.984Z",
+            "modified": "2026-11-30T11:16:43.984Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://funnelsfunnel2nj.swedencentral.cloudapp.azure.com/ch/ch_mgrs_fb/']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-30T11:16:43.984Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--871ef72c-23b8-4473-9879-af30f08f492b",
             "created": "2025-11-11T12:37:55.444Z",
             "modified": "2025-11-11T12:37:55.444Z",
@@ -6001,6 +6081,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-09-16T14:09:03.31Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--0af74003-0fed-4639-a244-226cbd131afe",
+            "created": "2026-11-30T11:16:44.226Z",
+            "modified": "2026-11-30T11:16:44.226Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://stonerestart.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-30T11:16:44.226Z"
         },
         {
             "type": "indicator",
@@ -6433,6 +6529,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-09-16T14:09:02.331Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--f96b6285-061a-48c9-94f0-fca3dd374d19",
+            "created": "2026-11-30T11:07:39.056Z",
+            "modified": "2026-11-30T11:07:39.056Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://fefxbs.com/nwowhdiuraY/whq7wZG8DWaM9MqK2kLT29fa8f']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-11-30T11:07:39.056Z"
         },
         {
             "type": "indicator",

@@ -3450,6 +3450,21 @@
     "notes": "n/a"
   },
   {
+    "id": "0f0fe536-2a36-4028-bdac-ae3bf88f39a3",
+    "type": "URL",
+    "indicator": "https://tootstoys.com",
+    "created_at": "2026-11-30T11:13:41.552Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "15390bf4-3f0d-44ad-bddf-8f10f62cb4ec",
     "type": "URL",
     "indicator": "https://tinyurl.com/4pf6f2z6",
@@ -3499,6 +3514,21 @@
     "type": "URL",
     "indicator": "https://shining-gain.com",
     "created_at": "2025-10-27T12:38:38.623Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "6045ff8a-5302-49d4-b552-688337e2a265",
+    "type": "URL",
+    "indicator": "https://ctrk.klclick3.com/l/01M6VV811J63W0XG8N894GZWWP_37",
+    "created_at": "2026-11-30T11:16:43.754Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [
@@ -4680,6 +4710,36 @@
     "notes": "n/a"
   },
   {
+    "id": "9bda31cc-5140-4df9-889f-478b47ba525c",
+    "type": "URL",
+    "indicator": "https://serologystein.boats",
+    "created_at": "2026-11-30T11:09:40.079Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "f9165806-8874-4a34-ae14-d795d657ee94",
+    "type": "URL",
+    "indicator": "https://flowcode.com/p/UhcLcLD5",
+    "created_at": "2026-11-30T11:09:39.759Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "4b01779d-2e7a-42da-bd2d-9b301c4d0cc1",
     "type": "URL",
     "indicator": "https://mligros.cc/ch/",
@@ -5265,6 +5325,21 @@
     "notes": "n/a"
   },
   {
+    "id": "8f8f3661-4b60-4b74-83a0-3ee5d9a56d57",
+    "type": "URL",
+    "indicator": "https://funnelsfunnel2nj.swedencentral.cloudapp.azure.com/ch/ch_mgrs_fb/",
+    "created_at": "2026-11-30T11:16:43.984Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "871ef72c-23b8-4473-9879-af30f08f492b",
     "type": "URL",
     "indicator": "https://aberratio.ch",
@@ -5614,6 +5689,21 @@
     "type": "URL",
     "indicator": "https://migrosangebote.top",
     "created_at": "2025-09-16T14:09:03.310Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "0af74003-0fed-4639-a244-226cbd131afe",
+    "type": "URL",
+    "indicator": "https://stonerestart.com",
+    "created_at": "2026-11-30T11:16:44.226Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [
@@ -6019,6 +6109,21 @@
     "type": "URL",
     "indicator": "https://migrosgeschenk.top",
     "created_at": "2025-09-16T14:09:02.331Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "f96b6285-061a-48c9-94f0-fca3dd374d19",
+    "type": "URL",
+    "indicator": "https://fefxbs.com/nwowhdiuraY/whq7wZG8DWaM9MqK2kLT29fa8f",
+    "created_at": "2026-11-30T11:07:39.056Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [
