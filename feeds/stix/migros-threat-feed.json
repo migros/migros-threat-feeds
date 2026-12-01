@@ -6565,6 +6565,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--fcb439cc-b9ed-4426-abda-0bd5cd9ebc77",
+            "created": "2026-12-01T11:36:29.443Z",
+            "modified": "2026-12-01T11:36:29.443Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://ntmmnqd.com/nwowfUadH9Z/Fl3wcDcs9WbGGGoJw3vba01972']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-01T11:36:29.443Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--eca90f54-15d0-4e7d-96d1-c62ccb115d43",
             "created": "2025-10-10T14:21:07.788Z",
             "modified": "2025-10-10T14:21:07.788Z",

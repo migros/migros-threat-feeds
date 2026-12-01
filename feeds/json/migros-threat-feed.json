@@ -6150,6 +6150,21 @@
     "notes": "n/a"
   },
   {
+    "id": "fcb439cc-b9ed-4426-abda-0bd5cd9ebc77",
+    "type": "URL",
+    "indicator": "https://ntmmnqd.com/nwowfUadH9Z/Fl3wcDcs9WbGGGoJw3vba01972",
+    "created_at": "2026-12-01T11:36:29.443Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "eca90f54-15d0-4e7d-96d1-c62ccb115d43",
     "type": "URL",
     "indicator": "https://migrosrewards.top/",
