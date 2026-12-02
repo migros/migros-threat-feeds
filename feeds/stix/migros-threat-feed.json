@@ -3717,6 +3717,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--8e68c041-38d2-4aaa-972e-2e66542faf56",
+            "created": "2026-12-02T15:23:32.018Z",
+            "modified": "2026-12-02T15:23:32.018Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://heardcatch.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-02T15:23:32.018Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--e524ccc6-5c33-4435-b036-c2fca63dc4b6",
             "created": "2025-12-11T12:41:08.753Z",
             "modified": "2025-12-11T12:41:08.753Z",
@@ -3745,6 +3761,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-10-10T14:22:12.517Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--e20f127b-2213-4cf2-a849-20e0b2e94234",
+            "created": "2026-12-02T15:23:31.266Z",
+            "modified": "2026-12-02T15:23:31.266Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'http://emmtntntmanin.vielegali.com/MExlQVFkc2JVb3d5WHdZcERRakhMNENKbFVxLy9oU2VxUWs2OENvV3haRzlrMTdndXZpU2MxUUhjN1oxaTlwN3Q3Vy9sVGJxZEFmS2NLUHFhSHJMb0hxS3lnYkxQeUNsRFlRRzVKZVB3aUhnNCsxNXpaKy85d1lURmdGMS9tY00_']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-02T15:23:31.266Z"
         },
         {
             "type": "indicator",
@@ -4769,6 +4801,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-10-10T14:22:12.513Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--7b5cc5f2-09b2-4849-9a52-2fec456a7bbd",
+            "created": "2026-12-02T15:23:31.709Z",
+            "modified": "2026-12-02T15:23:31.709Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://journeysstep6ck.swedencentral.cloudapp.azure.com/ch/ch_mgrs_fb/']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-02T15:23:31.709Z"
         },
         {
             "type": "indicator",
