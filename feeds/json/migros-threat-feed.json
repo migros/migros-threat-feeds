@@ -3435,6 +3435,21 @@
     "notes": "n/a"
   },
   {
+    "id": "f1d3d015-8892-4bdc-8488-46f3e777c118",
+    "type": "URL",
+    "indicator": "https://journeyquestions6xf.swedencentral.cloudapp.azure.com/ch/ch_mgrs_fb/",
+    "created_at": "2026-12-08T06:11:14.461Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "fcb76d53-c249-4f1c-9a5a-b760919b86e6",
     "type": "URL",
     "indicator": "https://migrosreward.165486.com/ch",
@@ -3979,6 +3994,21 @@
     "type": "URL",
     "indicator": "https://connectfusion.life/say-hello-to-next-level-barrier-repair/",
     "created_at": "2025-07-15T07:43:00.563Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "88c7d0d9-be4b-4bb9-bf3e-7e3a7732f6c5",
+    "type": "URL",
+    "indicator": "https://ctrk.klclick3.com/l/01M6VV811J63W0XG8N894GZWWP_42",
+    "created_at": "2026-12-08T06:11:14.080Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [
@@ -4624,6 +4654,21 @@
     "type": "URL",
     "indicator": "https://now.umfragech.shop",
     "created_at": "2026-11-20T09:30:20.917Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "b049937c-719f-4a40-b5ce-32900ba32087",
+    "type": "URL",
+    "indicator": "https://juiceshaker.com",
+    "created_at": "2026-12-08T06:11:14.743Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [

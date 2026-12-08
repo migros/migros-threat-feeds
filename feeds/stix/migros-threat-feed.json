@@ -3669,6 +3669,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--f1d3d015-8892-4bdc-8488-46f3e777c118",
+            "created": "2026-12-08T06:11:14.461Z",
+            "modified": "2026-12-08T06:11:14.461Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://journeyquestions6xf.swedencentral.cloudapp.azure.com/ch/ch_mgrs_fb/']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-08T06:11:14.461Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--fcb76d53-c249-4f1c-9a5a-b760919b86e6",
             "created": "2025-10-10T14:22:12.534Z",
             "modified": "2025-10-10T14:22:12.534Z",
@@ -4257,6 +4273,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-07-15T07:43:00.563Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--88c7d0d9-be4b-4bb9-bf3e-7e3a7732f6c5",
+            "created": "2026-12-08T06:11:14.080Z",
+            "modified": "2026-12-08T06:11:14.080Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://ctrk.klclick3.com/l/01M6VV811J63W0XG8N894GZWWP_42']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-08T06:11:14.08Z"
         },
         {
             "type": "indicator",
@@ -4945,6 +4977,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2026-11-20T09:30:20.917Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--b049937c-719f-4a40-b5ce-32900ba32087",
+            "created": "2026-12-08T06:11:14.743Z",
+            "modified": "2026-12-08T06:11:14.743Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://juiceshaker.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-08T06:11:14.743Z"
         },
         {
             "type": "indicator",
