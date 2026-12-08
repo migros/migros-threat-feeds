@@ -3660,6 +3660,21 @@
     "notes": "n/a"
   },
   {
+    "id": "6dbb5a7c-1967-49ea-9bc3-fe6d3cfaa0b2",
+    "type": "URL",
+    "indicator": "https://script.google.com/macros/s/AKfycbxc_0AsxZ5VQfry-nAcSl7WxdcV88BAUItaPZvjCzz1x0KjwJ0yi6-B4PkgVA01pHDLrg/exec",
+    "created_at": "2026-12-08T06:30:17.589Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "ef442504-fcc3-4110-87cc-7c41683639b5",
     "type": "URL",
     "indicator": "https://ctrk.klclick3.com/l/01M6VV811J63W0XG8N894GZWWP_40",
@@ -4564,6 +4579,21 @@
     "type": "URL",
     "indicator": "https://migrovips.top/ch",
     "created_at": "2025-10-10T14:22:12.439Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "82233014-86c2-400f-b56b-84ec537e4811",
+    "type": "URL",
+    "indicator": "https://script.google.com/macros/s/AKfycbwwLroyyJn2m5YI5T6Pto2DcYzEyxk_Vcxm-mtyF_B0TGAsRR2i__xZD_qmK-yWKN6peg/exec",
+    "created_at": "2026-12-08T06:35:19.554Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [
@@ -5614,6 +5644,21 @@
     "type": "URL",
     "indicator": "https://www.migrosspremium.top/ch",
     "created_at": "2025-10-10T14:21:07.809Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "f450c033-bb32-4ac7-9d4f-b8ef56c3147b",
+    "type": "URL",
+    "indicator": "https://corecartsflow.shop/c/GgLsyHoIppTZ",
+    "created_at": "2026-12-06T02:55:10.639Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [

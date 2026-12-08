@@ -3909,6 +3909,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--6dbb5a7c-1967-49ea-9bc3-fe6d3cfaa0b2",
+            "created": "2026-12-08T06:30:17.589Z",
+            "modified": "2026-12-08T06:30:17.589Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://script.google.com/macros/s/AKfycbxc_0AsxZ5VQfry-nAcSl7WxdcV88BAUItaPZvjCzz1x0KjwJ0yi6-B4PkgVA01pHDLrg/exec']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-08T06:30:17.589Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--ef442504-fcc3-4110-87cc-7c41683639b5",
             "created": "2026-11-18T07:13:59.287Z",
             "modified": "2026-11-18T07:13:59.287Z",
@@ -4881,6 +4897,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-10-10T14:22:12.439Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--82233014-86c2-400f-b56b-84ec537e4811",
+            "created": "2026-12-08T06:35:19.554Z",
+            "modified": "2026-12-08T06:35:19.554Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://script.google.com/macros/s/AKfycbwwLroyyJn2m5YI5T6Pto2DcYzEyxk_Vcxm-mtyF_B0TGAsRR2i__xZD_qmK-yWKN6peg/exec']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-08T06:35:19.554Z"
         },
         {
             "type": "indicator",
@@ -6001,6 +6033,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-10-10T14:21:07.809Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--f450c033-bb32-4ac7-9d4f-b8ef56c3147b",
+            "created": "2026-12-06T02:55:10.639Z",
+            "modified": "2026-12-06T02:55:10.639Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://corecartsflow.shop/c/GgLsyHoIppTZ']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-06T02:55:10.639Z"
         },
         {
             "type": "indicator",
