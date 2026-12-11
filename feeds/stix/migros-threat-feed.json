@@ -3573,6 +3573,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--ed6e0e02-df7b-43f0-9690-014f1550cc6c",
+            "created": "2026-12-11T10:49:30.774Z",
+            "modified": "2026-12-11T10:49:30.774Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://script.google.com/macros/s/AKfycbx64WvyPhlgC6HBzBOo2RXKbr0rNaA4K3aS_yuKh2Am22nteLmqQrGCaBPgSDJUbvOR7w/exec']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:49:30.774Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--d2b8bf15-3c47-4dc2-8c95-2f5c8cfacd7d",
             "created": "2026-11-27T11:09:03.388Z",
             "modified": "2026-11-27T11:09:03.388Z",
@@ -4241,6 +4257,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2026-11-20T09:30:21.505Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--b530e391-78ab-4655-ba6c-dfbf518b70ab",
+            "created": "2026-12-11T10:45:29.717Z",
+            "modified": "2026-12-11T10:45:29.717Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://rocketbudget.net']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:45:29.717Z"
         },
         {
             "type": "indicator",
@@ -4945,6 +4977,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-10-10T14:22:12.51Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--b83f6375-85e7-471f-99e6-4f4a85294882",
+            "created": "2026-12-11T10:49:31.214Z",
+            "modified": "2026-12-11T10:49:31.214Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://oakwoodcommerce.shop/l/ajAH1UtnQ9ogCn1yYvTj1Xt4wFu']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:49:31.214Z"
         },
         {
             "type": "indicator",
@@ -7009,6 +7057,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2026-11-16T13:33:51.426Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--974b65b3-3cda-4fa4-be7f-727041440793",
+            "created": "2026-12-11T10:45:29.406Z",
+            "modified": "2026-12-11T10:45:29.406Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://script.google.com/macros/s/AKfycbw1EoIbIHB6AgLIis11RgpwiPD12vo08LDoRJZacP3FsxiBYfBO3dNSFaVqCmT2NZMr/exec']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-11T10:45:29.406Z"
         }
     ]
 }
