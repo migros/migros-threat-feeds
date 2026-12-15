@@ -4021,6 +4021,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--d0c2d9fb-e3a7-4146-83d9-4b7dd4872158",
+            "created": "2026-12-15T15:58:01.091Z",
+            "modified": "2026-12-15T15:58:01.091Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://script.google.com/macros/s/AKfycbxJ_2_i_jkmWwLUm0PvBZ2ldFGF8Nk2KsFx2zy_zn20c-kPmDB65k_jV95GPY3n0pswzA/exec']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-15T15:58:01.091Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--31768d5c-5b12-4205-bf00-ecc7957e3a7c",
             "created": "2025-10-10T14:21:07.552Z",
             "modified": "2025-10-10T14:21:07.552Z",
@@ -5413,6 +5429,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--ed0ad157-b33e-4c8a-affc-f073ca6651cd",
+            "created": "2026-12-15T15:55:59.587Z",
+            "modified": "2026-12-15T15:55:59.587Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://script.google.com/macros/s/AKfycbwbF5QGKf5FC_8HEkaBEoRtQQgzNFyvpG1EsZL3WtQ9xTdReeYoqMi8w0P5E4bJ_a53/exec']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-15T15:55:59.587Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--4d7c4e36-b83c-4279-aaf4-63517b70ba0e",
             "created": "2025-11-12T12:38:10.297Z",
             "modified": "2025-11-12T12:38:10.297Z",
@@ -5505,6 +5537,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-07-30T14:50:15.542Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--bda62cc9-08f7-4658-b38e-d7e551e294cd",
+            "created": "2026-12-15T15:58:01.601Z",
+            "modified": "2026-12-15T15:58:01.601Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://ilvaris.com']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-15T15:58:01.601Z"
         },
         {
             "type": "indicator",

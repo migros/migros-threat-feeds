@@ -3765,6 +3765,21 @@
     "notes": "n/a"
   },
   {
+    "id": "d0c2d9fb-e3a7-4146-83d9-4b7dd4872158",
+    "type": "URL",
+    "indicator": "https://script.google.com/macros/s/AKfycbxJ_2_i_jkmWwLUm0PvBZ2ldFGF8Nk2KsFx2zy_zn20c-kPmDB65k_jV95GPY3n0pswzA/exec",
+    "created_at": "2026-12-15T15:58:01.091Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "31768d5c-5b12-4205-bf00-ecc7957e3a7c",
     "type": "URL",
     "indicator": "https://migrosreward.77588.cc/link/c_pay.html",
@@ -5070,6 +5085,21 @@
     "notes": "n/a"
   },
   {
+    "id": "ed0ad157-b33e-4c8a-affc-f073ca6651cd",
+    "type": "URL",
+    "indicator": "https://script.google.com/macros/s/AKfycbwbF5QGKf5FC_8HEkaBEoRtQQgzNFyvpG1EsZL3WtQ9xTdReeYoqMi8w0P5E4bJ_a53/exec",
+    "created_at": "2026-12-15T15:55:59.587Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "4d7c4e36-b83c-4279-aaf4-63517b70ba0e",
     "type": "URL",
     "indicator": "https://domido.xyz/register/1/cc/index.php",
@@ -5149,6 +5179,21 @@
     "type": "URL",
     "indicator": "https://www.migros.ch.survey.ydns.eu",
     "created_at": "2025-07-30T14:50:15.542Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "bda62cc9-08f7-4658-b38e-d7e551e294cd",
+    "type": "URL",
+    "indicator": "https://ilvaris.com",
+    "created_at": "2026-12-15T15:58:01.601Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [
