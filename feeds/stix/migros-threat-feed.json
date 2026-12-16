@@ -4677,6 +4677,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--1b9bf6d1-4847-4426-87b8-8ed99aa2f84f",
+            "created": "2026-12-16T09:54:35.163Z",
+            "modified": "2026-12-16T09:54:35.163Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://src.ice-manusedandnewtireshop.com/daily.php']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-16T09:54:35.163Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--b99c28dd-347e-4b42-aaf6-128b20bd4f4e",
             "created": "2025-10-10T14:21:07.767Z",
             "modified": "2025-10-10T14:21:07.767Z",
@@ -5633,6 +5649,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2025-10-10T14:21:07.751Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--5da760c6-e5b3-49b7-b27a-5c09754aba5b",
+            "created": "2026-12-16T09:54:35.519Z",
+            "modified": "2026-12-16T09:54:35.519Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://steps-quiz3jp.swedencentral.cloudapp.azure.com/ch/ch_mgrs_fb/']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-16T09:54:35.519Z"
         },
         {
             "type": "indicator",

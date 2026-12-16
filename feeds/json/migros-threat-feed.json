@@ -4380,6 +4380,21 @@
     "notes": "n/a"
   },
   {
+    "id": "1b9bf6d1-4847-4426-87b8-8ed99aa2f84f",
+    "type": "URL",
+    "indicator": "https://src.ice-manusedandnewtireshop.com/daily.php",
+    "created_at": "2026-12-16T09:54:35.163Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "b99c28dd-347e-4b42-aaf6-128b20bd4f4e",
     "type": "URL",
     "indicator": "http://migroteams.click/",
@@ -5269,6 +5284,21 @@
     "type": "URL",
     "indicator": "http://migrosreward.900168.com/",
     "created_at": "2025-10-10T14:21:07.751Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "5da760c6-e5b3-49b7-b27a-5c09754aba5b",
+    "type": "URL",
+    "indicator": "https://steps-quiz3jp.swedencentral.cloudapp.azure.com/ch/ch_mgrs_fb/",
+    "created_at": "2026-12-16T09:54:35.519Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [
