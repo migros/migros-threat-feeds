@@ -6981,6 +6981,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--d6ef3bbf-3b5d-4f89-93cc-6cd9beabc55d",
+            "created": "2026-12-17T14:03:11.355Z",
+            "modified": "2026-12-17T14:03:11.355Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://script.google.com/macros/s/AKfycbx2FxhcMppai_lJHngAbj5iTCslwMs9KJoO5DUGWajE-cTaoZOQakJMn7F6CMHOEqq-/exec']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-17T14:03:11.355Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--fc877ba5-6717-4b94-87f0-5ad9c9660ddd",
             "created": "2025-10-10T14:22:12.496Z",
             "modified": "2025-10-10T14:22:12.496Z",
