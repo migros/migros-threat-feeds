@@ -3509,6 +3509,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--c843f344-ba54-4c88-bc86-453cffd0b677",
+            "created": "2026-12-17T10:02:43.186Z",
+            "modified": "2026-12-17T10:02:43.186Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://supermercabh-gift.com/nwowlFVusji/dbGZrOMCJgQUDdpmymdE8b6c35']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-17T10:02:43.186Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--d5d66fdb-1890-4c3a-a3aa-7bfbb9098f22",
             "created": "2025-11-03T09:20:30.170Z",
             "modified": "2025-11-03T09:20:30.170Z",
