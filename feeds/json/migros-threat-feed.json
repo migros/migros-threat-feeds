@@ -3915,6 +3915,21 @@
     "notes": "n/a"
   },
   {
+    "id": "0834c89f-3155-4b82-abfd-8ba65bd3dd71",
+    "type": "URL",
+    "indicator": "https://script.google.com/macros/s/AKfycbxdcsJJyPaTSe_6C0oE7nhZsDReNse0ddWfDSOLTKDkzULyghmLHNS9e7eyYEq5yrON/exec",
+    "created_at": "2026-12-21T18:25:47.733Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "151f8b9a-25e5-4876-86cf-ef9808aa7800",
     "type": "URL",
     "indicator": "https://migros2025spunkte.top/ch",

@@ -4181,6 +4181,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--0834c89f-3155-4b82-abfd-8ba65bd3dd71",
+            "created": "2026-12-21T18:25:47.733Z",
+            "modified": "2026-12-21T18:25:47.733Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://script.google.com/macros/s/AKfycbxdcsJJyPaTSe_6C0oE7nhZsDReNse0ddWfDSOLTKDkzULyghmLHNS9e7eyYEq5yrON/exec']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-21T18:25:47.733Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--151f8b9a-25e5-4876-86cf-ef9808aa7800",
             "created": "2025-10-10T14:21:07.716Z",
             "modified": "2025-10-10T14:21:07.716Z",
