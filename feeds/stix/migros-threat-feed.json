@@ -5397,6 +5397,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--1bfc5bf9-6df7-4941-8689-b5dc9a7d198f",
+            "created": "2026-12-23T07:41:58.213Z",
+            "modified": "2026-12-23T07:41:58.213Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://ctdo.estorifi.com/news/more/KydVJ7FnLA-rXDD5SSffUrYydD0']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-23T07:41:58.213Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--0c1ca346-65f1-4ebb-af3c-b0e5e36e15d2",
             "created": "2026-11-24T14:33:10.811Z",
             "modified": "2026-11-24T14:33:10.811Z",
@@ -6609,6 +6625,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2026-01-28T12:45:03.408Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--6ce52d32-be3e-4fbb-81e4-4c68a71fb7f7",
+            "created": "2026-12-23T07:41:59.347Z",
+            "modified": "2026-12-23T07:41:59.347Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://journeys-quizzes6bi.swedencentral.cloudapp.azure.com/ch/ch_mgrs_fb/']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-23T07:41:59.347Z"
         },
         {
             "type": "indicator",

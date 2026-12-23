@@ -5055,6 +5055,21 @@
     "notes": "n/a"
   },
   {
+    "id": "1bfc5bf9-6df7-4941-8689-b5dc9a7d198f",
+    "type": "URL",
+    "indicator": "https://ctdo.estorifi.com/news/more/KydVJ7FnLA-rXDD5SSffUrYydD0",
+    "created_at": "2026-12-23T07:41:58.213Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "0c1ca346-65f1-4ebb-af3c-b0e5e36e15d2",
     "type": "URL",
     "indicator": "https://caseys-giftsboxs.com/ghcw6d2iIvE/t0rYldMsPt9ITxEBczQh9fde56",
@@ -6184,6 +6199,21 @@
     "type": "URL",
     "indicator": "https://aenderungpgbgja.ch/",
     "created_at": "2026-01-28T12:45:03.408Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "6ce52d32-be3e-4fbb-81e4-4c68a71fb7f7",
+    "type": "URL",
+    "indicator": "https://journeys-quizzes6bi.swedencentral.cloudapp.azure.com/ch/ch_mgrs_fb/",
+    "created_at": "2026-12-23T07:41:59.347Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [
