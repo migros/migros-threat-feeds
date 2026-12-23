@@ -3645,6 +3645,21 @@
     "notes": "n/a"
   },
   {
+    "id": "1d3cbd60-d24f-49f9-b857-8243171bf0ca",
+    "type": "URL",
+    "indicator": "https://zpr.io/G2FAUaqwcepJ",
+    "created_at": "2026-12-23T14:31:37.477Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
     "id": "3fd8ad13-bad2-4453-9291-a1b29a6df71a",
     "type": "URL",
     "indicator": "http://migrosmy.click/",
@@ -6319,6 +6334,21 @@
     "type": "URL",
     "indicator": "https://migros-switzerlandangebot.techniker-tk.com",
     "created_at": "2026-02-06T09:51:10.502Z",
+    "confidence": -1,
+    "source": "MIGROS-CDC",
+    "tags": [
+      "phishing",
+      "brand-abuse",
+      "migros"
+    ],
+    "tlp": "TLP:CLEAR",
+    "notes": "n/a"
+  },
+  {
+    "id": "a26aff64-571e-4da2-bbc5-f58351da9d72",
+    "type": "URL",
+    "indicator": "https://ch-kundenaktion.com/k/",
+    "created_at": "2026-12-23T14:31:37.827Z",
     "confidence": -1,
     "source": "MIGROS-CDC",
     "tags": [

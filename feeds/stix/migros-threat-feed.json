@@ -3893,6 +3893,22 @@
         {
             "type": "indicator",
             "spec_version": "2.1",
+            "id": "indicator--1d3cbd60-d24f-49f9-b857-8243171bf0ca",
+            "created": "2026-12-23T14:31:37.477Z",
+            "modified": "2026-12-23T14:31:37.477Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://zpr.io/G2FAUaqwcepJ']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-23T14:31:37.477Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
             "id": "indicator--3fd8ad13-bad2-4453-9291-a1b29a6df71a",
             "created": "2025-10-10T14:21:07.778Z",
             "modified": "2025-10-10T14:21:07.778Z",
@@ -6753,6 +6769,22 @@
             "pattern_type": "stix",
             "pattern_version": "2.1",
             "valid_from": "2026-02-06T09:51:10.502Z"
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--a26aff64-571e-4da2-bbc5-f58351da9d72",
+            "created": "2026-12-23T14:31:37.827Z",
+            "modified": "2026-12-23T14:31:37.827Z",
+            "name": "n/a",
+            "description": "n/a",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://ch-kundenaktion.com/k/']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-23T14:31:37.827Z"
         },
         {
             "type": "indicator",
